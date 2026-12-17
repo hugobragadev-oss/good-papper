@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Papper</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header class="topo">
+       <h1 class="logo">Good Papper</h1>
+       <nav class="menu">
+           <a href="#produtos">Produtos</a>
+           <a href="#como-funciona">Como funciona</a>
+           <a href="#contato">Contato</a>
+       </nav>
+    </header>
+
+    <main>
+
+        <section class="banner-destaque-container">
+    <div class="carrossel">
+        <div class="slides" id="slides">
+            <!-- Slide 1 -->
+            <div class="banner-destaque slide-1">
+                <div class="banner-texto">
+                    <span class="banner-tag">COLEÇÃO EXCLUSIVA</span>
+                    <h2>Personalize do seu jeito</h2>
+                    <p>Canecas, camisas e agendas com a sua arte.</p>
+                </div>
+                <a href="#produtos" class="btn-banner">COMPRAR &gt;</a>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="banner-destaque slide-2">
+                <div class="banner-texto">
+                    <span class="banner-tag">PROMOÇÃO DA SEMANA</span>
+                    <h2>Canecas com até 20% OFF</h2>
+                    <p>Envie sua foto ou frase e presenteie quem você ama.</p>
+                </div>
+                <a href="#produtos" class="btn-banner">APROVEITAR &gt;</a>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="banner-destaque slide-3">
+                <div class="banner-texto">
+                    <span class="banner-tag">FRETE GRÁTIS</span>
+                    <h2>Pedidos acima de R$ 100</h2>
+                    <p>Aproveite para montar o seu kit personalizado.</p>
+                </div>
+                <a href="#produtos" class="btn-banner">VER KIT &gt;</a>
+            </div>
+        </div>
+
+        <!-- Bolinhas clicáveis -->
+        <div class="banner-bolinhas">
+            <span class="bolinha ativa" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    </div>
+</section>
+
+        <!-- Banner de Ofertas em Movimento -->
+        <section class="banner-ofertas">
+           <div class="faixa-ofertas">
+               <span>🔥 OFERTA: Caneca Personalizada de R$ 49,90 por R$ 39,90</span>
+               <span>⚡ Camisa Estampada com 15% OFF nesta semana!</span>
+               <span>🎁 Agenda com Nome: frete grátis acima de R$ 100</span>
+               <!-- Repetimos os itens para o loop ficar suave sem buraco -->
+               <span>🔥 OFERTA: Caneca Personalizada de R$ 49,90 por R$ 39,90</span>
+               <span>⚡ Camisa Estampada com 15% OFF nesta semana!</span>
+               <span>🎁 Agenda com Nome: frete grátis acima de R$ 100</span>
+            </div>
+        </section>
+
+        <selection id="produtos" class="catalogo">
+            <h2>Nossos personalizados</h2>
+
+            <h2 class="titulo categoria">Kit Festa</h2>
+
+            <div class="carrossel-produtos">
+              <button class="seta seta-esquerda" onclick="rolarLinha(this, -1)">&#10094;</button>
+
+    <div class="linha-produtos">
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Caneca Personalizada</h3>
+            <p class="preco">R$ 39,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Camisa Estampada</h3>
+            <p class="preco">R$ 59,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <!-- Esse 5º item vai ficar escondido à direita até clicar na seta -->
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+    </div>
+
+    <button class="seta seta-direita" onclick="rolarLinha(this, 1)">&#10095;</button>
+</div>
+
+            <h2 class="titulo-categoria">Topos de bolo</h2>
+
+            <div class="carrossel-produtos">
+              <button class="seta seta-esquerda" onclick="rolarLinha(this, -1)">&#10094;</button>
+
+    <div class="linha-produtos">
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Caneca Personalizada</h3>
+            <p class="preco">R$ 39,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Camisa Estampada</h3>
+            <p class="preco">R$ 59,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <!-- Esse 5º item vai ficar escondido à direita até clicar na seta -->
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+    </div>
+
+    <button class="seta seta-direita" onclick="rolarLinha(this, 1)">&#10095;</button>
+</div>
+
+             <h2 class="titulo-categoria">Caixinhas</h2>
+
+           <div class="carrossel-produtos">
+              <button class="seta seta-esquerda" onclick="rolarLinha(this, -1)">&#10094;</button>
+
+    <div class="linha-produtos">
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Caneca Personalizada</h3>
+            <p class="preco">R$ 39,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Camisa Estampada</h3>
+            <p class="preco">R$ 59,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Agenda com Nome</h3>
+            <p class="preco">R$ 49,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <!-- Esse 5º item vai ficar escondido à direita até clicar na seta -->
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+
+        <article class="card-produto">
+            <div class="img-placeholder">Foto do produto</div>
+            <h3>Topo de Bolo Extra</h3>
+            <p class="preco">R$ 29,99</p>
+            <a href="#" class="btn-card">Comprar</a>
+        </article>
+    </div>
+
+    <button class="seta seta-direita" onclick="rolarLinha(this, 1)">&#10095;</button>
+</div>
+        </selection>
+    </main>
+
+    <footer class="rodape">
+       <p>&copy; 2026 GOOD PEPPER - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+    let indiceAtual = 0;
+    const slides = document.getElementById('slides');
+    const bolinhas = document.querySelectorAll('.bolinha');
+    const totalSlides = bolinhas.length;
+
+    function irParaSlide(indice) {
+        indiceAtual = indice;
+        slides.style.transform = `translateX(-${indice * 100}%)`;
+
+        // Remove 'ativa' de todas as bolinhas e coloca só na atual
+        bolinhas.forEach(b => b.classList.remove('ativa'));
+        bolinhas[indice].classList.add('ativa');
+    }
+
+    // Troca de slide automaticamente a cada 4 segundos (4000ms)
+    setInterval(() => {
+        indiceAtual = (indiceAtual + 1) % totalSlides;
+        irParaSlide(indiceAtual);
+    }, 4000);
+
+    function rolarLinha(botao, direcao) {
+    // Acha a div .linha-produtos dentro da mesma categoria do botão clicado
+    const linha = botao.parentElement.querySelector('.linha-produtos');
+    
+    // Rola 300px para a direita (1) ou esquerda (-1)
+    linha.scrollBy({
+        left: direcao * 300,
+        behavior: 'smooth'
+    });
+}
+
+</script>
+    
+</body>
+</html>
